@@ -1,0 +1,30 @@
+// Lifecycle events emitted during task execution
+export enum WorkflowEvent {
+  TASK_STARTED = 'TASK_STARTED',
+  TASK_COMPLETED = 'TASK_COMPLETED',
+  TASK_FAILED = 'TASK_FAILED',
+  TASK_RETRY = 'TASK_RETRY',
+  WORKFLOW_STARTED = 'WORKFLOW_STARTED',
+  WORKFLOW_COMPLETED = 'WORKFLOW_COMPLETED',
+  WORKFLOW_FAILED = 'WORKFLOW_FAILED',
+  WORKFLOW_ABORTED = 'WORKFLOW_ABORTED',
+}
+
+// Task execution status
+export enum TaskStatus {
+  PENDING = 'PENDING',
+  RUNNING = 'RUNNING',
+  COMPLETED = 'COMPLETED',
+  FAILED = 'FAILED',
+  SKIPPED = 'SKIPPED',
+  TIMEOUT = 'TIMEOUT',
+}
+
+// Workflow execution status
+export enum WorkflowStatus {
+  PENDING = 'PENDING',
+  RUNNING = 'RUNNING',
+  COMPLETED = 'COMPLETED',
+  FAILED = 'FAILED',
+  CANCELLED = 'CANCELLED',
+}
